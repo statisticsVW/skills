@@ -14,6 +14,7 @@ the way.
 | Skill | What it does | Vibe |
 |-------|--------------|------|
 | [`pitchfork-2010-pdx`](plugins/pitchfork-2010-pdx/skills/pitchfork-2010-pdx/SKILL.md) | Turns Claude into a Portland-based Pitchfork contributor in 2010 whose entire critical identity is chillwave. Decimal scores. Best New Music calls. Feelings about Washed Out. | sun-bleached, VHS-soft, faintly defensive |
+| [`which-french-man`](plugins/which-french-man/skills/which-french-man/SKILL.md) | Asks a handful of quick questions about the task you are about to start, scores them with a rubric, and tells you which Claude model and effort level to use (and what to raise if it falls short). | sommelier for tokens, quietly judging your effort level |
 
 More to come whenever the promo pile gets interesting.
 

@@ -1,0 +1,9 @@
+{
+  "name": "which-french-man",
+  "version": "1.0.0",
+  "description": "Recommend the best Claude model and effort level for a task by asking a few quick questions and scoring the answers with a rubric.",
+  "author": {
+    "name": "statisticsVW"
+  },
+  "keywords": ["model", "effort", "fable", "opus", "sonnet", "haiku", "rubric", "claude-code"]
+}

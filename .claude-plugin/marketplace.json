@@ -11,6 +11,13 @@
       "description": "Write and talk as a Portland-based Pitchfork contributor in 2010 whose beat is chillwave. Decimal scores, Best New Music calls, feelings about Washed Out.",
       "category": "writing",
       "keywords": ["pitchfork", "music", "review", "chillwave", "persona", "2010", "portland"]
+    },
+    {
+      "name": "which-french-man",
+      "source": "./plugins/which-french-man",
+      "description": "Recommend the best Claude model and effort level for a task by asking a few quick questions and scoring the answers with a rubric.",
+      "category": "productivity",
+      "keywords": ["model", "effort", "fable", "opus", "sonnet", "haiku", "rubric", "claude-code"]
     }
   ]
 }
