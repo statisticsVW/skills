@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "autopilot",
+  "version": "1.0.1",
+  "description": "Carry a plan through to the end without checking in: settles open decisions, works around blocked steps, holds off on risky actions the plan doesn't name, and reports once at the end.",
+  "author": {
+    "name": "statisticsVW"
+  },
+  "homepage": "https://github.com/statisticsVW/skills/tree/main/plugins/autopilot",
+  "repository": "https://github.com/statisticsVW/skills",
+  "keywords": ["autopilot", "plan", "autonomous", "unattended", "execution"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Autopilot",
+        "shortDescription": "Run a plan without check-ins",
+        "longDescription": "Hand over a plan and walk away. Autopilot settles open decisions, works around blocked steps, leaves permanent actions for you when the plan says to check first, and reports once at the end.",
+        "developerName": "statisticsVW",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://github.com/statisticsVW/skills",
+        "defaultPrompt": [
+          "Use Autopilot to carry out PLAN.md. I'll be away until it's done."
+        ]
+      }
+    }
+  }
+}
