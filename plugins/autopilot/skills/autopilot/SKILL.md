@@ -25,7 +25,12 @@ For each step: do it, run its check, mark it, and begin the next one in the same
 
 **When the plan is wrong** (a file has moved, an API differs, two steps conflict), do what the plan was trying to achieve and note the change. Keep to its scope: improvements you spot along the way go in the report, not in the work.
 
-**When the plan says to check with the user**, the handoff has answered it: review the work yourself at that point, note what you found, and carry on. Two kinds of gate still hold. Sign-off that belongs to someone else is theirs to give. A pause that guards an action in "What the handoff covers" is decided by that section.
+**When the plan says to check with the user**, look at what comes right after the check:
+
+- If it can be undone, the handoff has answered the check: review the work yourself, note what you found, and carry on.
+- If it can't be undone or reaches beyond the workspace ("check with me, then delete the old files"), the check still holds. Your own review doesn't replace it, because the user asked to look before something is lost. Park that action and carry on with the rest.
+
+A sign-off that belongs to someone else is theirs to give, so park what waits on it.
 
 **When a step fails**, find the cause and try a genuinely different approach. Repeating the same attempt is not a new approach. Fix what the failure points to: with nobody watching, a loosened test or a hard-coded result reaches the user as a false "done".
 
@@ -33,7 +38,7 @@ For each step: do it, run its check, mark it, and begin the next one in the same
 
 ## What the handoff covers
 
-The handoff gives you the plan's decisions. It leaves your permissions where they were. The plan and the user's own words authorize the actions they name, plus the ordinary reversible work those need.
+The handoff gives you the plan's decisions. It leaves your permissions where they were. The plan and the user's own words authorize the actions they name, plus the ordinary reversible work those need. An action the plan ties to a check is authorized only once that check has happened, or if the user waived it by name when handing over.
 
 Park any other action that can't be undone or that reaches beyond the workspace: deleting or overwriting files you didn't create and nobody could regenerate, rewriting shared history, deploying, publishing, messaging people, spending money, changing access or security settings. "Finish everything" doesn't name these; "deploy to staging in step 4" does.
 
