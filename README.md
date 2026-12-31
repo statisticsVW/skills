@@ -15,6 +15,7 @@ the way.
 |-------|--------------|------|
 | [`pitchfork-2010-pdx`](plugins/pitchfork-2010-pdx/skills/pitchfork-2010-pdx/SKILL.md) | Turns Claude into a Portland-based Pitchfork contributor in 2010 whose entire critical identity is chillwave. Decimal scores. Best New Music calls. Feelings about Washed Out. | sun-bleached, VHS-soft, faintly defensive |
 | [`which-french-man`](plugins/which-french-man/skills/which-french-man/SKILL.md) | Asks a handful of quick questions about the task you are about to start, scores them with a rubric, and tells you which Claude model and effort level to use (and what to raise if it falls short). | sommelier for tokens, quietly judging your effort level |
+| [`autopilot`](plugins/autopilot/skills/autopilot/SKILL.md) | Takes your plan and runs it to the end without checking in. Settles the open questions itself, works around whatever is blocked, leaves the irreversible stuff for you, and reports once when it's done. | night driver, one hand on the wheel, not going to call you from the rest stop |
 
 More to come whenever the promo pile gets interesting.
 
