@@ -1,0 +1,20 @@
+{
+  "name": "skils",
+  "interface": {
+    "displayName": "skils"
+  },
+  "plugins": [
+    {
+      "name": "autopilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/autopilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

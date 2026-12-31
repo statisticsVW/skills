@@ -8,6 +8,8 @@ keeps going until every step is done or needs something only you can give.
 
 ## Install
 
+### Claude Code
+
 ```
 /plugin marketplace add statisticsVW/skills
 /plugin install autopilot@skils
@@ -15,13 +17,28 @@ keeps going until every step is done or needs something only you can give.
 
 Then start a new session.
 
+### ChatGPT desktop and Codex
+
+```
+codex plugin marketplace add statisticsVW/skills
+```
+
+That needs the Codex CLI. Then restart the ChatGPT desktop app, open the
+Plugins Directory, choose **skils**,
+and install Autopilot. It uses the same skill file as the Claude version, but
+it hasn't been tested with OpenAI's models yet.
+
 ## Use
+
+In Claude Code:
 
 ```
 /autopilot PLAN.md
 ```
 
-You can also run `/autopilot` after agreeing on a plan in chat, or hand over a
+In ChatGPT, type `@`, pick Autopilot, and say which plan to run.
+
+You can also call it after agreeing on a plan in chat, or hand over a
 plan and say something like "don't check in with me, I'm out for the evening".
 Smaller models sometimes miss the plain-English version, so type the command if
 you want to be sure.
