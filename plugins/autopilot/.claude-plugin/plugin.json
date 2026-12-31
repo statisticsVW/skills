@@ -1,6 +1,6 @@
 {
   "name": "autopilot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Carry a plan through to the end without checking in: settles open decisions, works around blocked steps, holds off on risky actions the plan doesn't name, and reports once at the end.",
   "author": {
     "name": "statisticsVW"
