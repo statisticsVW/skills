@@ -18,6 +18,13 @@
       "description": "Recommend the best Claude model and effort level for a task by asking a few quick questions and scoring the answers with a rubric.",
       "category": "productivity",
       "keywords": ["model", "effort", "fable", "opus", "sonnet", "haiku", "rubric", "claude-code"]
+    },
+    {
+      "name": "autopilot",
+      "source": "./plugins/autopilot",
+      "description": "Carry a plan through to the end without checking in: settles open decisions, works around blocked steps, holds off on risky actions the plan doesn't name, and reports once at the end.",
+      "category": "productivity",
+      "keywords": ["autopilot", "plan", "autonomous", "unattended", "execution", "claude-code"]
     }
   ]
 }
